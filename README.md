@@ -44,18 +44,18 @@ I believe good engineering is not about knowing every tool. It's about understan
 
 ### ⚔ Backend Engineering
 
-- Java
-- Spring Boot
-- REST API design
+- Java ✔
+- Spring Boot ✔
+- REST API design ✔
 - Authentication & authorization
-- Database-driven applications
+- Database-driven applications ✔
 
 </td>
 <td width="50%" valign="top">
 
 ### ◈ Systems & Architecture
 
-- Computer networking
+- Computer networking ✔
 - Operating systems
 - Distributed systems
 - System design
@@ -68,7 +68,8 @@ I believe good engineering is not about knowing every tool. It's about understan
 
 ### ⌘ Infrastructure & Tools
 
-- PostgreSQL
+- PostgreSQL ✔
+- Postman ✔
 - Git & GitHub
 - Docker
 - Linux
@@ -79,7 +80,7 @@ I believe good engineering is not about knowing every tool. It's about understan
 
 ### ✧ Frontend & Integration
 
-- JavaScript
+- JavaScript ✔
 - React
 - Vite
 - Tailwind CSS
