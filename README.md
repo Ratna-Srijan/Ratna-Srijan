@@ -1,7 +1,7 @@
  <!--
   CYBER SAGE — ROYAL GOTHIC LUXURY
   GitHub Profile: Ratna-Srijan
-  Repository: Ratna-Srijan/ Ratna-Srijan
+  Repository: Ratna-Srijan/Ratna-Srijan
 -->
 
 <div align="center">
@@ -154,17 +154,98 @@ Through **Cyber Sage**, I document what I learn, explain technical concepts, and
 
 <br/>
 
-## Ⅵ. THE GUILD
+## Ⅵ. THE LEARNING ARCHIVE
 
-<div align="center">
+*Knowledge is not collected. It is built, tested, and understood.*
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ratna-Srijan&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D4AF37&text_color=C9B98F&icon_color=D4AF37&ring_color=D4AF37" height="165" />
+An evolving record of my engineering journey — documenting the fundamentals I study, the concepts I investigate, and the systems I implement.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ratna-Srijan&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D4AF37&text_color=C9B98F" height="165" />
+Every entry represents something I've taken the time to understand beyond simply making it work.
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Ratna-Srijan&hide_border=true&background=0D0D0D&ring=D4AF37&fire=E8B84A&currStreakLabel=D4AF37&sideLabels=C9B98F&currStreakNum=E8D9B5&sideNums=E8D9B5&dates=8C8069" width="75%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:100D08,50:30220D,100:100D08&height=3&section=header" width="85%" />
+
+### ◈ CURRENT FIELD OF STUDY ◈
+
+# COMPUTER NETWORKING
+
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY_STUDYING-D4AF37?style=for-the-badge&labelColor=0D0D0D" />
+
+*Understanding how machines communicate, how networks operate, and what happens beneath the applications we use every day.*
+
+</div>
+
+### The areas I'm exploring
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Ⅰ · Networking Fundamentals**
+
+- Network models
+- OSI & TCP/IP
+- Network protocols
+- Addressing and subnetting
+
+</td>
+<td width="50%" valign="top">
+
+**Ⅱ · Transport & Communication**
+
+- TCP and UDP
+- Ports and sockets
+- Connection management
+- Client-server communication
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Ⅲ · Application Layer**
+
+- HTTP and HTTPS
+- DNS
+- Web communication
+- Application protocols
+
+</td>
+<td width="50%" valign="top">
+
+**Ⅳ · Java Network Programming**
+
+- Java networking APIs
+- Socket programming
+- Client-server applications
+- Practical network implementations
+
+</td>
+</tr>
+</table>
+
+### The learning approach
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30220D,50:8B6914,100:30220D&height=2&section=header" width="65%" />
+
+**STUDY** &nbsp; → &nbsp; **UNDERSTAND** &nbsp; → &nbsp; **IMPLEMENT** &nbsp; → &nbsp; **DOCUMENT**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30220D,50:8B6914,100:30220D&height=2&section=header" width="65%" />
+
+</div>
+
+My notes, experiments, and practical implementations will gradually find their place in the archive.
+
+<div align="center">
+
+<a href="https://github.com/Ratna-Srijan?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_LEARNING_REPOSITORIES-0D0D0D?style=for-the-badge&logo=github&logoColor=D4AF37" />
+</a>
 
 </div>
 
