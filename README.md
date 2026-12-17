@@ -1,138 +1,203 @@
- <!-- Replace YOUR_USERNAME and the other placeholders before publishing. -->
+ <!--
+  CYBER SAGE — ROYAL GOTHIC LUXURY
+  GitHub Profile: Ratna-Srijan
+  Repository: Ratna-Srijan/ Ratna-Srijan
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:171717,100:8B6B32&text=CYBER%20SAGE&fontColor=F5D78E&fontSize=58&fontAlignY=38&desc=BUILD.%20UNDERSTAND.%20ENGINEER.&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070707,35:17120B,70:30220D,100:070707&height=260&section=header&text=CYBER%20SAGE&fontSize=76&fontColor=D4AF37&fontAlignY=36&desc=ENGINEERING%20WITH%20INTENT.&descSize=17&descAlignY=57&descColor=E8D9B5&animation=twinkling" width="100%" />
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=D6B76A&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Software+Engineering;Java+%7C+Backend+Development+%7C+Networking;Learning+how+systems+work+under+the+hood;Building+real+things%2C+one+concept+at+a+time." alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=19&duration=3200&pause=1100&color=D4AF37&center=true&vCenter=true&width=700&lines=BUILDING+SYSTEMS+THAT+MATTER.;UNDERSTANDING+BEYOND+THE+SURFACE.;LEARNING.+ENGINEERING.+SHARING.;TURNING+COMPLEXITY+INTO+CLARITY." alt="Animated introduction" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=F5D78E)](https://github.com/YOUR_USERNAME)
-[![YouTube](https://img.shields.io/badge/YouTube-09090B?style=for-the-badge&logo=youtube&logoColor=F5D78E)](YOUR_YOUTUBE_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=F5D78E)](YOUR_LINKEDIN_LINK)
+[![GitHub](https://img.shields.io/badge/GitHub-0B0B0B?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/Ratna-Srijan)
+[![YouTube](https://img.shields.io/badge/YouTube-0B0B0B?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://www.youtube.com/@CyberSage-Dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/ratna-srijan/)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30220D,50:D4AF37,100:30220D&height=2&section=header" width="75%" />
 
 </div>
 
----
+<br/>
 
-## `whoami`
+## Ⅰ. THE ENGINEER
 
-I'm a Computer Science student interested in understanding how software systems work, designing reliable applications, and solving real-world engineering problems.
+> *"Do not merely use technology. Understand it. Question it. Build with it."*
 
-My primary focus is **Java and backend engineering**. I enjoy going beyond simply using technologies — understanding the principles behind them, experimenting with implementations, and building things from the ground up.
+I'm **Ratna Srijan**, also known as **Cyber Sage** — a computer science student and aspiring software engineer interested in building systems that solve real problems.
 
-- Exploring Computer Networking and Java Network Programming.
-- Learning backend engineering with Java and Spring Boot.
-- Interested in system architecture, distributed systems and cloud computing.
-- Building practical projects and sharing the development process.
-- Learning in public through code, documentation and educational content.
+My focus is on understanding how software works beneath the surface: from networking and backend architecture to databases, distributed systems, and cloud infrastructure.
 
-> I believe the best way to understand a system is to understand why it exists, how it works, and how to build it yourself.
+I believe good engineering is not about knowing every tool. It's about understanding problems deeply enough to choose the right tools and build reliable solutions.
 
-## `current_focus`
+<br/>
+
+## Ⅱ. AREAS OF PURSUIT
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Backend Engineering
+### ⚔ Backend Engineering
 
 - Java
 - Spring Boot
-- REST APIs
-- PostgreSQL
-- Authentication & Authorization
-- Distributed Systems
+- REST API design
+- Authentication & authorization
+- Database-driven applications
 
 </td>
 <td width="50%" valign="top">
 
-### Computer Science
+### ◈ Systems & Architecture
 
-- Computer Networking
-- Operating Systems
-- Database Systems
-- Concurrency
-- System Design
-- Cloud Architecture
+- Computer networking
+- Operating systems
+- Distributed systems
+- System design
+- Cloud architecture
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⌘ Infrastructure & Tools
+
+- PostgreSQL
+- Git & GitHub
+- Docker
+- Linux
+- Development tooling
+
+</td>
+<td width="50%" valign="top">
+
+### ✧ Frontend & Integration
+
+- JavaScript
+- React
+- Vite
+- Tailwind CSS
+- Backend integration
 
 </td>
 </tr>
 </table>
 
-## `tech_stack`
+<br/>
 
-<div align="center">
+## Ⅲ. THE WORKSHOP
 
-**LANGUAGES**
+*Ideas are interesting. Implementations are evidence.*
 
-<img src="https://skillicons.dev/icons?i=java,js,python&theme=dark" />
+I'm interested in developing practical software that demonstrates engineering principles, solves meaningful problems, and can be understood, tested, and improved.
 
-**BACKEND & DATABASE**
+### Featured engineering work
 
-<img src="https://skillicons.dev/icons?i=spring,postgres,redis,maven&theme=dark" />
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**FRONTEND**
+**01 — OpsDesk**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
+An engineering-focused project exploring operational intelligence, automation, and practical developer workflows.
 
-**TOOLS & ENVIRONMENT**
+[Explore my repositories →](https://github.com/Ratna-Srijan?tab=repositories)
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,idea,vscode&theme=dark" />
+</td>
+<td width="50%" valign="top">
 
-</div>
+**02 — Java Networking**
 
-## `what_i_build`
+Learning networking fundamentals and translating concepts into practical Java implementations.
 
-I focus on projects that help me understand engineering concepts through practical implementation.
+[Explore my repositories →](https://github.com/Ratna-Srijan?tab=repositories)
 
-- Backend systems and RESTful applications.
-- Networked applications using Java.
-- Authentication and authorization systems.
-- Software architecture and automation.
-- Experiments involving concurrency and distributed systems.
-
-## `beyond_the_code`
-
-I'm also building an educational journey around Computer Science and software engineering.
-
-Through **Cyber Sage**, I aim to explain complex concepts, implement them using real code, and livestream the process of building actual software.
-
-The objective is simple: learn, build, share, and grow together.
-
-## `github_activity`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=09090B&title_color=D6B76A&icon_color=D6B76A&text_color=E5E5E5&ring_color=D6B76A" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=09090B&title_color=D6B76A&text_color=E5E5E5" />
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=09090B&ring=D6B76A&fire=D6B76A&currStreakLabel=D6B76A&sideLabels=E5E5E5&dates=888888" />
+## Ⅳ. THE CODEX
 
-</div>
-
-## `connect`
-
-Have an interesting idea, a technical discussion, or a project worth building?
-
-I'm always interested in connecting with people who enjoy learning, engineering and creating things.
+*The tools are instruments. Understanding is the craft.*
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORK-171717?style=for-the-badge&logo=github&logoColor=D6B76A)](https://github.com/YOUR_USERNAME)
+<img src="https://skillicons.dev/icons?i=java,spring,js,react,vite,tailwind,postgres,docker,git,github,linux,idea&theme=dark" />
 
-[![YouTube](https://img.shields.io/badge/WATCH_CYBER_SAGE-171717?style=for-the-badge&logo=youtube&logoColor=D6B76A)](YOUR_YOUTUBE_LINK)
+</div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:8B6B32,50:171717,100:09090B" width="100%" />
+## Ⅴ. BUILDING IN PUBLIC
 
-**`BUILD WITH PURPOSE. UNDERSTAND THE WHY.`**
+I believe learning becomes more meaningful when the process is shared.
+
+Through **Cyber Sage**, I document what I learn, explain technical concepts, and share the process of building software — including the challenges, mistakes, and discoveries along the way.
+
+**The goal:** create a space where developers can learn together, follow real implementations, and ask questions without feeling that they need to know everything already.
+
+<div align="center">
+
+<a href="https://www.youtube.com/@CyberSage-Dev">
+<img src="https://img.shields.io/badge/ENTER_THE_WORKSHOP-YouTube-0B0B0B?style=for-the-badge&logo=youtube&logoColor=D4AF37" />
+</a>
+
+</div>
+
+<br/>
+
+## Ⅵ. THE GUILD
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ratna-Srijan&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D4AF37&text_color=C9B98F&icon_color=D4AF37&ring_color=D4AF37" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ratna-Srijan&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D4AF37&text_color=C9B98F" height="165" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Ratna-Srijan&hide_border=true&background=0D0D0D&ring=D4AF37&fire=E8B84A&currStreakLabel=D4AF37&sideLabels=C9B98F&currStreakNum=E8D9B5&sideNums=E8D9B5&dates=8C8069" width="75%" />
+
+</div>
+
+<br/>
+
+## Ⅶ. THE CHRONICLES
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ratna-Srijan&bg_color=0D0D0D&color=C9B98F&line=D4AF37&point=E8D9B5&area=true&area_color=30220D&hide_border=true" width="100%" />
+
+</div>
+
+<br/>
+
+## Ⅷ. OPEN THE GATES
+
+Interested in software engineering, backend development, system architecture, or building something meaningful?
+
+I'm always open to connecting with people who enjoy learning, creating, and solving problems.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORK-0D0D0D?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/Ratna-Srijan)
+
+[![YouTube](https://img.shields.io/badge/WATCH_THE_JOURNEY-0D0D0D?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://www.youtube.com/@CyberSage-Dev)
+
+[![LinkedIn](https://img.shields.io/badge/CONNECT-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/ratna-srijan/)
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070707,45:211809,100:070707&height=150&section=footer&animation=twinkling" width="100%" />
+
+<sub><i>CYBER SAGE · BUILD WITH PURPOSE · LEAVE SOMETHING WORTH EXPLORING</i></sub>
 
 </div>
